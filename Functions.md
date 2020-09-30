@@ -85,3 +85,5 @@ func main() {
 }
 ```
 - Ở trên, nếu ta chỉ muốn lấy giá trị diện tích mà không cần lấy giá trị chu vi thì ta dùng ký tự "_" (nghĩa là bỏ giá trị chu vi đi). Nếu đặt tên biến để lấy giá trị chu vi trả về mà không được sử dụng thì chương trình sẽ báo lỗi.
+
+refer: https://golangbot.com/functions/
