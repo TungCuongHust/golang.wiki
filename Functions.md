@@ -36,3 +36,22 @@ func main(){
      fmt.Println("Total price is", totalPrice)
 }
 ```
+### Trả về nhiều giá trị
+- Ví dụ: Viết chương trình trả về chu vi và diện tích của hình chữ nhật.
+```
+package main
+import("fmt")
+func rectProps(length, width float64)(float64, float64){
+   var area = length*width
+   var primeter = (length + width)*2
+   return area, perimeter
+}
+func main(){
+   area, perimeter := rectProps(10.8, 5.6)
+   fmt.Printf("Area %f Perimeter %f", area, perimeter)
+}
+```
+- giá trị trả về như sau:
+```
+Area 60.480000 Perimeter 32.800000  
+```
