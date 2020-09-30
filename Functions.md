@@ -55,3 +55,33 @@ func main(){
 ```
 Area 60.480000 Perimeter 32.800000  
 ```
+### Trả về các giá trị được đặt tên
+- Nó có thể trả về các giá trị được đặt tên từ một function. Nếu một giá trị trả về được đặt tên,nó có thể được khai báo ở dòng đầu của cùng với khai báo function.
+Ví dụ:
+
+```
+func rectProps(length, width float64)(area, perimeter float64) {  
+    area = length * width
+    perimeter = (length + width) * 2
+    return //no explicit return value
+}
+```
+- area và perimeter là các giá trị trả về được đặt tên trong function ở trên. Lưu ý rằng câu lệnh return trong hàm trên sẽ không trả về bất kì một giá trị nào một cách rõ ràng.
+### Định danh trống.
+- _ là định danh trống trong Go. Được dùng khi không muốn sử dụng giá trị nào đó được trả về thì ta dùng "_".
+
+Ví dụ:
+```
+package main
+import ("fmt")
+func rectProps(length, width float64) (float64, float64) {  
+    var area = length * width
+    var perimeter = (length + width) * 2
+    return area, perimeter
+}
+func main() {  
+    area, _ := rectProps(10.8, 5.6) // perimeter is discarded
+    fmt.Printf("Area %f ", area)
+}
+```
+- Ở trên, nếu ta chỉ muốn lấy giá trị diện tích mà không cần lấy giá trị chu vi thì ta dùng ký tự "_" (nghĩa là bỏ giá trị chu vi đi). Nếu đặt tên biến để lấy giá trị chu vi trả về mà không được sử dụng thì chương trình sẽ báo lỗi.
