@@ -1,4 +1,8 @@
 - Từ version 1.11 trở đi, Go support module, tức là ta có thể viết code ra bên ngoài thư mục **GOPATH/src** mà phiên bản trước đó bắt buộc phải viết trong thư mục này.
+- GOPATH có chứa các thư mục:
+  - $GOPATH/src: nơi chứa tất cả mã nguồn Go của bạn và thư mục mã nguồn bên thứ ba.
+  - $GOPATH/pkg: chứa các gói
+  - $GOPATH/bin: chứa các file nhị phân
 - refer: 
   - https://techmaster.vn/posts/34856/gioi-thieu-go-module-trong-go-v111-chao-tam-biet-gopath
   - https://thongthele.blogspot.com/2019/02/tinh-nang-modules-trong-go.html
