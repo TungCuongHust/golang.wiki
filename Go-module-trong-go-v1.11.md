@@ -1,0 +1,2 @@
+- Từ version 1.11 trở đi, Go support module, tức là ta có thể viết code ra bên ngoài thư mục **GOPATH/src** mà phiên bản trước đó bắt buộc phải viết trong thư mục này.
+refer: https://techmaster.vn/posts/34856/gioi-thieu-go-module-trong-go-v111-chao-tam-biet-gopath
